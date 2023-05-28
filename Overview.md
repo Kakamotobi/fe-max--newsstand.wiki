@@ -15,7 +15,7 @@
 ### Recent Headlines
 - Two boxes that each automatically roll through different sets of 5 recent headlines.
 #### Requirements
-- [ ] Each set has 5 headlines that roll every 5 minutes infinitely.
+- [ ] Each set has 5 headlines that roll every 5 seconds infinitely.
 - [ ] Avoid rolling at the same time (give a 1 second difference).
 - [ ] The headlines should roll "over".
 - [ ] Upon hover, pause rolling, and underline the headline.
